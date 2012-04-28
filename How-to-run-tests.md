@@ -1,7 +1,7 @@
-# QUnit Tests
+## QUnit Tests
 
 Open steal/test/qunit.html in any browser.
 
-# Commandline Tests
+## Commandline Tests
 
 From the JMVC root, run ./js steal/test/run.js (in OSX) and js steal/test/run.js (in Windows)
