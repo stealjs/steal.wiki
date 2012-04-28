@@ -1,3 +1,5 @@
+# How to run tests
+
 ## QUnit Tests
 
 Open steal/test/qunit.html in any browser.
