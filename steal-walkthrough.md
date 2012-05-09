@@ -14,7 +14,7 @@
  - generators
  - pluginify
 
-## Dependency Management
+## Dependency Management `steal()`
 
 The core dependency management part of StealJS is `steal`.
 
@@ -58,18 +58,14 @@ that points to `todo.js` relative to `steal.js` like:
 </html>
 ```
 
+__Step 3__: Inside of `todo.js`, use `steal( path, ... )` to load any scripts and css you need to run:
 
-
-Next, from your HTML page, add a script tag to __steal.js__:
-
-```html
-<script type='text/javascript' src='../../static/steal.js'></script>
-```
-
-Add the path to your first script, relative to the page you are on:
-
-```html
-<script type='text/javascript' src='../../scripts/steal.js'></script>
+```javascript
+steal('todo.css','helper/util.js', function(){
+  // this function is called after todo.css and helper/util.js have finished loading
+  // if util.js itself has steals, this function will wait until those are also 
+  // complete
+})
 ```
 
 ### Loading scripts and css
