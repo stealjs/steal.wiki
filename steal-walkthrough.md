@@ -42,7 +42,23 @@ __Step 1__ : Download __steal.js__ and copy it into the static folder so the "st
        - helper/
           - util.js 
 
-[picture of ]
+__Step 2__ : In `todo.html`, add a script tag that loads steal and add a "data-main" attribute
+that points to `todo.js` relative to `steal.js` like:
+
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Todos</title>
+    </head>
+    <body>
+        <h1>My Sample Project</h1>
+        <script data-main="todo.js" src="static/steal.js"></script>
+    </body>
+</html>
+```
+
+
 
 Next, from your HTML page, add a script tag to __steal.js__:
 
