@@ -5,6 +5,7 @@
 
 # Requirements
 
+* `steal build` using not-rhino
 * var steal = require('steal');
    * Appears to be [working](https://github.com/bitovi/steal/blob/node/node/test/steal.js).
 * npm install steal
