@@ -1,0 +1,16 @@
+# Node bits
+
+* Builder for [pluginify](https://github.com/bitovi/steal-build) - Need to incorporate this some how
+* Node [branch](https://github.com/bitovi/steal/tree/node)
+
+# Requirements
+
+* `steal build` using not-rhino - **in progress**
+* var steal = require('steal'); - **working**
+   * Appears to be [working](https://github.com/bitovi/steal/blob/node/node/test/steal.js).
+* npm install steal
+* `steal` global command. - **in progress**
+   * Needs subcommands for `build`, `generate`, and `clean`.
+* a way to bring `steal.js` along with steal. - **planning**
+   * Possibly as a [postinstall script](https://npmjs.org/doc/scripts.html).
+   * Possibly with `steal.js` as its own npm module.
