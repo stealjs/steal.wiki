@@ -9,7 +9,7 @@
 
 * `steal build` using not-rhino - **in progress**
 * var steal = require('steal'); - **complete**
-   * Appears to be [working](https://github.com/bitovi/steal/blob/node/node/test/steal.js).
+   * Already [working](https://github.com/bitovi/steal/blob/node/node/test/steal.js).
 * npm install steal
 * `steal` global command. - **in progress**
    * Needs subcommands for `build`, `generate`, `get`, and `clean`.
