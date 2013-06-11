@@ -6,11 +6,13 @@
 # Requirements
 
 * `steal build` using not-rhino - **in progress**
-* var steal = require('steal'); - **working**
+* var steal = require('steal'); - **complete**
    * Appears to be [working](https://github.com/bitovi/steal/blob/node/node/test/steal.js).
 * npm install steal
 * `steal` global command. - **in progress**
    * Needs subcommands for `build`, `generate`, and `clean`.
+* `steal.js` as a separate GitHub project. - **in progress**
+   * [Created](https://github.com/bitovi/steal.js), need to use it in this project.
 * a way to bring `steal.js` along with steal. - **planning**
    * Possibly as a [postinstall script](https://npmjs.org/doc/scripts.html).
    * Possibly with `steal.js` as its own npm module.
