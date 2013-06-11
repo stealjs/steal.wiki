@@ -4,6 +4,7 @@
 
 * Builder for [pluginify](https://github.com/bitovi/steal-build) - Need to incorporate this some how
 * Node [branch](https://github.com/bitovi/steal/tree/node)
+* [My working branch](https://github.com/matthewp/steal/tree/newnode).
 
 # Requirements
 
