@@ -1,5 +1,7 @@
 # Node bits
 
+## Links
+
 * Builder for [pluginify](https://github.com/bitovi/steal-build) - Need to incorporate this some how
 * Node [branch](https://github.com/bitovi/steal/tree/node)
 
@@ -10,7 +12,7 @@
    * Appears to be [working](https://github.com/bitovi/steal/blob/node/node/test/steal.js).
 * npm install steal
 * `steal` global command. - **in progress**
-   * Needs subcommands for `build`, `generate`, and `clean`.
+   * Needs subcommands for `build`, `generate`, `get`, and `clean`.
 * `steal.js` as a separate GitHub project. - **in progress**
    * [Created](https://github.com/bitovi/steal.js), need to use it in this project.
 * a way to bring `steal.js` along with steal. - **planning**
