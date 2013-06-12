@@ -9,6 +9,7 @@
 # Requirements
 
 * `steal build` using not-rhino - **in progress**
+   * Current issue: jsdom doesn't load the scripts that Steal is appending to the dom. Need to figure out if this is a jsdom issue or mine.
 * var steal = require('steal'); - **complete**
    * Already [working](https://github.com/bitovi/steal/blob/node/node/test/steal.js).
 * npm install steal
