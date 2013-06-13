@@ -17,6 +17,7 @@
 * npm install steal
 * `steal` global command. - **in progress**
    * Needs subcommands for `build`, `generate`, `get`, and `clean`.
+      * `build` is complete. You can see the api by typing `steal build --help` or `steal help build`
 * `steal.js` as a separate GitHub project. - **in progress**
    * [Created](https://github.com/bitovi/steal.js), need to use it in this project.
 * a way to bring `steal.js` along with steal. - **planning**
