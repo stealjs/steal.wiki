@@ -8,7 +8,7 @@
 
 # Requirements
 
-* `steal build` using not-rhino - **in progress**
+* `steal build` using not-rhino - **complete**
    * Page's steal is loaded from jsdom.
    * The "main" script is loaded, and it's dependencies are fetched.
    * Finally packing into production.js and production.css works.
