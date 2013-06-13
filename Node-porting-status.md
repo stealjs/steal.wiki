@@ -23,4 +23,4 @@
    * Possibly as a [postinstall script](https://npmjs.org/doc/scripts.html).
    * Possibly with `steal.js` as its own npm module.
 * Get tests to run and pass
-   * Use rhino for now.
+   * Uses rhino for now. 
