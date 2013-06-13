@@ -12,6 +12,7 @@
    * Page's steal is loaded from jsdom.
    * The "main" script is loaded, and it's dependencies are fetched.
    * Steal isn't firing it's `done` event, possibly because not all of the resources loading.
+      * It's because `less` files aren't finishing. The reason is that jsdom has a noop for XMLHttpRequest. See [issue](https://github.com/coolaj86/node-jquery/issues/21). I'm investigating using a Node xhr shim, otherwise can handle manually.
 * var steal = require('steal'); - **complete**
    * Already [working](https://github.com/bitovi/steal/blob/node/node/test/steal.js).
 * npm install steal
