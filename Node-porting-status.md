@@ -11,7 +11,7 @@
 * `steal build` using not-rhino - **in progress**
    * Page's steal is loaded from jsdom.
    * The "main" script is loaded, and it's dependencies are fetched.
-   * Finally packing into production.js is throwing an exception. **current issue**
+   * Finally packing into production.js and production.css works.
 * var steal = require('steal'); - **complete**
    * Already [working](https://github.com/bitovi/steal/blob/node/node/test/steal.js).
 * npm install steal
