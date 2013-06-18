@@ -6,6 +6,8 @@ Overview of what Steal is.
 
     npm install -g steal
 
+Installing steal gives you [steal.js](https://github.com/bitovi/steal.js) and the steal build tools.
+
 # Start using Steal
 
 To get Steal working on your page simply type
