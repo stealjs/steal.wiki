@@ -30,20 +30,26 @@ Walk through of building an app. Using generators, adding a new JavaScript file.
 
 ### Steal
 
+```javascript
 steal('my_module', function(myModule){
   // Use myModule
 });
+```
 
 ### AMD
 
+```javascript
 define(['my_module'], function(myModule){
   // Use myModule
 });
+```
 
 ### CommonJS
 
+```javascript
 var myModule = require('my_module');
 // Use myModule
+```
 
 # Switching to Steal
 
