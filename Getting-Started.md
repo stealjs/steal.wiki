@@ -1,6 +1,6 @@
 # Steal
 
-Overview of what Steal is.
+Steal provides infrastructure for managing dependencies in your projects. It allows you to code modularly, with development being as easy as refreshing the browser. Steal's build tools will package all of your app's dependencies together to limit the number of requests in your production environment.
 
 # Installation
 
