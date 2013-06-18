@@ -10,7 +10,7 @@ Installing steal gives you [steal.js](https://github.com/bitovi/steal.js) and th
 
 # Start using Steal
 
-To get Steal working on your page simply type
+To get Steal setup simply type the following command within the root folder of your project:
 
     steal install
 
