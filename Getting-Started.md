@@ -1,6 +1,6 @@
 # Steal
 
-__Steal__ provides infrastructure for managing dependencies in your projects. It allows you to code modularly, with development being as easy as refreshing the browser. Steal's build tools will package all of your app's dependencies together to limit the number of requests in your production environment. Steal is unopinionated on the flavor of module syntax you choose, support **AMD**, **CommonJS**, **Steal**, and **[ES6](http://wiki.ecmascript.org/doku.php?id=harmony:modules)**
+__Steal__ provides infrastructure for managing dependencies in your projects. It allows you to code modularly, with development being as easy as refreshing the browser. Steal's build tools will package all of your app's dependencies together to limit the number of requests in your production environment. Steal is unopinionated on the flavor of module syntax you choose, support **AMD**, **CommonJS**, **Steal**, and **[Harmony](http://wiki.ecmascript.org/doku.php?id=harmony:modules)**
 
 # Installation
 
