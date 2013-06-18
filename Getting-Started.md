@@ -26,17 +26,24 @@ then add a script tag to your page:
 
 Walk through of building an app. Using generators, adding a new JavaScript file.
 
-## Steal
+## app.js
 
-Show steal syntax
+### Steal
 
-## AMD
+steal('my_module', function(myModule){
+  // Use myModule
+});
 
-Show AMD syntax
+### AMD
 
-## CommonJS
+define(['my_module'], function(myModule){
+  // Use myModule
+});
 
-Show CommonJS syntax
+### CommonJS
+
+var myModule = require('my_module');
+// Use myModule
 
 # Switching to Steal
 
