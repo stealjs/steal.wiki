@@ -17,7 +17,7 @@ Which will create the files `stealconfig.js` and `stealjs/steal.js`.
 then add a script tag to your page:
 
 ```html
-<script src="stealjs/steal.js"></script>
+<script src="stealjs/steal.js?app/app.js"></script>
 ```
 
 # Building an app
