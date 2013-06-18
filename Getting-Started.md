@@ -33,7 +33,7 @@ Your app can be structured to fit your needs, but roughly speaking you might hav
     my_module/my_module.js
     my_module/my_module.css
 
-In order to make teh creation of your application's skeleton easier you can use a [Yeoman](http://yeoman.io/) [generator](https://github.com/bitovi/steal-yeoman).
+In order to make the creation of your application's skeleton easier you can use a [Yeoman](http://yeoman.io/) [generator](https://github.com/bitovi/steal-yeoman).
 
 Walk through of building an app. Using generators, adding a new JavaScript file.
 
