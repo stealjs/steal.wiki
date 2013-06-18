@@ -10,7 +10,9 @@ Overview of what Steal is.
 
 To get Steal working on your page simply type
 
-    steal install # Copy of steal.js placed in stealjs/steal.js, stealconfig.js placed in .
+    steal install
+
+Which will create the files `stealconfig.js` and `stealjs/steal.js`.
 
 then add a script tag to your page:
 
