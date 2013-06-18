@@ -24,6 +24,15 @@ then add a script tag to your page:
 
 # Building an app
 
+Your app can be structured to fit your needs, but roughly speaking you might have something like:
+
+    stealconfig.js
+    stealjs/steal.js
+    app.html
+    app.js
+    my_module/my_module.js
+    my_module/my_module.css
+
 Walk through of building an app. Using generators, adding a new JavaScript file.
 
 ## app.js
