@@ -4,7 +4,6 @@
 
 * Builder for [pluginify](https://github.com/bitovi/steal-build) - Need to incorporate this some how
 * Node [branch](https://github.com/bitovi/steal/tree/node)
-* [My working branch](https://github.com/matthewp/steal/tree/newnode).
 
 # Requirements
 
@@ -12,7 +11,7 @@
    * Page's steal is loaded from jsdom.
    * The "main" script is loaded, and it's dependencies are fetched.
    * Finally packing into production.js and production.css works.
-* var steal = require('steal'); - **complete**
+* `var steal = require('steal');` - **complete**
    * Already [working](https://github.com/bitovi/steal/blob/node/node/test/steal.js).
 * npm install steal
 * `steal` global command. - **in progress**
