@@ -83,3 +83,7 @@ Explain how to use pluginify to convert projects to other types.
 ## Create standalone
 
 Explain how to use pluginify to create a standalone.
+
+# Packages
+
+Explain what packages are, how they can benefit your project, and how to use them.
