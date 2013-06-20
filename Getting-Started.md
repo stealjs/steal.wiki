@@ -19,7 +19,7 @@ Which will create the files `stealconfig.js` and `stealjs/steal.js`.
 then add a script tag to your page:
 
 ```html
-<script src="stealjs/steal.js?app/app.js"></script>
+<script src="stealjs/steal.js?app"></script>
 ```
 
 # Building an app
@@ -35,7 +35,7 @@ Your app can be structured to fit your needs, but roughly speaking you might hav
 
 In order to make the creation of your application's skeleton easier you can use a [Yeoman](http://yeoman.io/) [generator](https://github.com/bitovi/steal-yeoman).
 
-Walk through of building an app. Using generators, adding a new JavaScript file.
+In the script tag you set up earlier there is a parameter being passed to steal, `app`. This tells steal that the starting point for your application (the main file) is at `app/app.js`. So now let's open up that file and become coding.
 
 ## app.js
 
