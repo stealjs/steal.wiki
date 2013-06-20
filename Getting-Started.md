@@ -39,7 +39,13 @@ In the script tag you set up earlier there is a parameter being passed to steal,
 
 ## app.js
 
+Steal lets you chose from several popular module loading syntaxes. If you've used [node.js](http://nodejs.org/) before you're probably already familiar with CommonJS. A goal of the steal project is to allow you to code in another style you like, as well as import code that uses other syntaxes into your project.
+
+Here's a quick overview of each style.
+
 ### Steal
+
+Steal comes with it's own syntax using the global `steal` command. Steal will load JavaScript, CoffeeScript, CSs and Less, as well as a variety of templates. 
 
 ```javascript
 steal('my_module', function(myModule){
