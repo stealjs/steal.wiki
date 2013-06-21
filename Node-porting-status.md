@@ -14,14 +14,14 @@
 * `var steal = require('steal');` - **complete**
    * Already [working](https://github.com/bitovi/steal/blob/node/node/test/steal.js).
 * npm install steal
-* `steal` global command. - **in progress**
+* `steal` global command. - **complete**
    * Needs subcommands for `build`, `install`.
       * `build` is **complete**. You can see the api by typing `steal build --help` or `steal help build`
       * `install` is **complete**. Running `steal install` will create `stealconfig.js` and `stealjs/steal.js`
-* `steal.js` as a separate GitHub project. - **in progress**
+* `steal.js` as a separate GitHub project. - **complete**
    * [Created](https://github.com/bitovi/steal.js), need to use it in this project.
-* a way to bring `steal.js` along with steal. - **in progress**
+* a way to bring `steal.js` along with steal. - **complete**
    * Possibly as a [postinstall script](https://npmjs.org/doc/scripts.html).
    * Possibly with `steal.js` as its own npm module.
-* Get tests to run and pass
+* Get tests to run and pass - **in progress**
    * Uses rhino for now. 
