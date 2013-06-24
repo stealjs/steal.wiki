@@ -32,9 +32,11 @@ Your app can be structured to fit your needs, but roughly speaking you might hav
       * steal.js
    * app.html
    * app.js
+   * adder/
+      * adder.js
    * my_module/
       * my_module.js
-      * my_module.css
+      * my_module.less
 
 In order to make the creation of your application's skeleton easier you can use a [Yeoman](http://yeoman.io/) [generator](https://github.com/bitovi/steal-yeoman).
 
@@ -44,7 +46,20 @@ In the script tag you set up earlier there is a parameter being passed to steal,
 
 Steal lets you chose from several popular module loading syntaxes. If you've used [node.js](http://nodejs.org/) before you're probably already familiar with CommonJS. A goal of the steal project is to allow you to code in another style you like, as well as import code that uses other syntaxes into your project.
 
-Here's a quick overview of each style.
+Here's a quick overview of each style. Let's say you defined a steal module called `adder`.
+
+**adder.js**
+```javascript
+steal(function(){
+  function adder(a){
+    return function(b){
+      return a + b;
+    };
+  }
+
+  return adder;
+});
+```
 
 ### Steal
 
