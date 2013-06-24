@@ -55,6 +55,14 @@ Since steal is able to fetch non-code files like css, whose contents are simply 
 ```javascript
 steal('my_module', function(myModule){
   // Use myModule
+
+  function adder(a){
+    return function(b){
+      return a + b;
+    };
+  }
+
+  return adder;
 });
 ```
 
