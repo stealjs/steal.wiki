@@ -68,8 +68,8 @@ Steal comes with it's own syntax using the global `steal` command. Steal will lo
 Since steal is able to fetch non-code files like css, whose contents are simply inserted into the dom, those values will be set to `undefined` in the callback. For this reason, it's better to put your JavaScript dependencies in the front.
 
 ```javascript
-steal('adder', function(adder){
-  // Use adder
+steal('adder', 'my_module', 'my_module/my_module.css, function(adder, myModule){
+  // Use adder, myModule
 
   var addFive = adder(5);
   addFive(2); // -> 7
@@ -78,17 +78,31 @@ steal('adder', function(adder){
 
 ### AMD
 
+Superficially AMD looks similar to Steal, with the biggest differences being the use of the global function `define` which takes an array as the first argument (as opposed to listing the dependencies as separate arguments. Actually with AMD you can use either `define` or `require` to load modules.
+
+Listing all of the features of AMD is beyond the scope of this guide, however steal supports the full [AMD spec](https://github.com/amdjs/amdjs-api/wiki/AMD), including [loader plugins](https://github.com/amdjs/amdjs-api/wiki/Loader-Plugins).
+
 ```javascript
-define(['my_module'], function(myModule){
-  // Use myModule
+define(['adder', 'my_module'], function(adder, myModule){
+  // Use adder, myModule
+  var addFive = adder(5);
+  addFive(10); // -> 15
 });
 ```
 
 ### CommonJS
 
+CommonJS is different from steal and AMD in that it is ***flat***; no wrapper function is needed. This presents a challenge for module loaders; you can't simply inject the scripts into the page. Some other loaders work around this by requiring a wrapper function that includes the arguments `module`, `exports`, and `require`. However this means you can't bring in dependencies from Node.js (which doesn't require a wrapper script) without modifying them. Other module loaders work around this problem by asking you to build your app every time you make a modification, so you lose the live reload capability.
+
+Steal gives you the best of both works. CommonJS modules are flat, just like in Node, and you can develop your app simply by refreshing the browser.
+
+Building on our `adder` module, you can use it in your main `app.js` CommonJS file like so:
+
 ```javascript
-var myModule = require('my_module');
-// Use myModule
+var adder = require('adder')
+  , addFile = adder(5);
+
+addFive(3); // -> 8
 ```
 
 ## Building for production
