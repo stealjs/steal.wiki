@@ -117,6 +117,7 @@ var module1 = require('module1')
   , module2 = require('module2');
 ```
 
+Alternatively conversion can be defined from the command line (for scripting purposes) like so: `steal convert --to commonjs`.
 
 ## Create standalone
 
