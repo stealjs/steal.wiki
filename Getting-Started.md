@@ -116,6 +116,15 @@ var addFive = adder(5);
 export addFive;
 ```
 
+Will be translated to:
+
+```javascript
+var adder = __import("adder/adder");
+
+var addFive = adder(5);
+__export = addFive;
+```
+
 ### Defining syntax
 
 Syntax can be defined as a plugin to Steal. In fact all syntaxes are defined this way. Let's define the Harmony syntax as an example:
@@ -139,15 +148,6 @@ steal.syntax('harmony', {
     // Translate
   }
 });
-```
-
-Will be translated to:
-
-```javascript
-var adder = __import("adder/adder");
-
-var addFive = adder(5);
-__export = addFive;
 ```
 
 ## Building for production
