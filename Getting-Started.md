@@ -105,6 +105,26 @@ var adder = require('adder')
 addFive(3); // -> 8
 ```
 
+### Harmony
+
+The upcoming version of EMCAScript (the standardized version of JavaScript), ES6, [defines](http://wiki.ecmascript.org/doku.php?id=harmony:modules) a [new syntax](https://gist.github.com/wycats/51c96e3adcdb3a68cbc3) for modules. This new syntax is incompatible with ES5, and therefore will not run in any current browser environment. To get around this Steal does source translation, turning `import` into the function `__import`. For example, this Harmony module:
+
+```javascript
+import { adder } from "adder/adder";
+
+var addFive = adder(5);
+export addFive;
+```
+
+Will be translated to:
+
+```javascript
+var adder = __import("adder/adder");
+
+var addFive = adder(5);
+__export = addFive;
+```
+
 ## Building for production
 
 Once you are ready to release your app you should bundle up all of your apps resources by using steal's `build` command. Building is as simple as:
