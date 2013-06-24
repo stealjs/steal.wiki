@@ -26,12 +26,15 @@ then add a script tag to your page:
 
 Your app can be structured to fit your needs, but roughly speaking you might have something like:
 
-    stealconfig.js
-    stealjs/steal.js
-    app/app.html
-    app/app.js
-    app/my_module/my_module.js
-    app/my_module/my_module.css
+* app/
+   * stealconfig.js
+   * stealjs/
+      * steal.js
+   * app.html
+   * app.js
+   * my_module/
+      * my_module.js
+      * my_module.css
 
 In order to make the creation of your application's skeleton easier you can use a [Yeoman](http://yeoman.io/) [generator](https://github.com/bitovi/steal-yeoman).
 
