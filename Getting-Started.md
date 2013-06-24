@@ -100,7 +100,7 @@ Building on our `adder` module, you can use it in your main `app.js` CommonJS fi
 
 ```javascript
 var adder = require('adder')
-  , addFile = adder(5);
+  , addFive = adder(5);
 
 addFive(3); // -> 8
 ```
