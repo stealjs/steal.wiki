@@ -116,6 +116,31 @@ var addFive = adder(5);
 export addFive;
 ```
 
+### Defining syntax
+
+Syntax can be defined as a plugin to Steal. In fact all syntaxes are defined this way. Let's define the Harmony syntax as an example:
+
+```javascript
+steal.syntax('harmony', {
+  types: {
+    "js": function(options, success){
+      // Define an alternative fetching strategy for this type.
+    }
+  },
+
+  resolve: function(options){
+    var txt = this.translate(options.text);
+    var fn = new Function('__import', '__export', txt);
+    var exports = {};
+    fn.call(null, steal.require, exports);
+  },
+
+  translate: function(input){
+    // Translate
+  }
+});
+```
+
 Will be translated to:
 
 ```javascript
