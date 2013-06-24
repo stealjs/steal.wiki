@@ -48,7 +48,9 @@ Here's a quick overview of each style.
 
 ### Steal
 
-Steal comes with it's own syntax using the global `steal` command. Steal will load JavaScript, CoffeeScript, CSs and Less, as well as a variety of templates. 
+Steal comes with it's own syntax using the global `steal` command. Steal will load JavaScript, CoffeeScript, CSs and Less, as well as a variety of templates. When stealing modules, you can point to a folder, say `my_module/` and steal will fetch the file `my_module/my_module.js` by default. You can, of course, also point to specific files.
+
+Since steal is able to fetch non-code files like css, whose contents are simply inserted into the dom, those values will be set to `undefined` in the callback. For this reason, it's better to put your JavaScript dependencies in the front.
 
 ```javascript
 steal('my_module', function(myModule){
