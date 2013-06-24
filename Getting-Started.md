@@ -68,7 +68,7 @@ Steal comes with it's own syntax using the global `steal` command. Steal will lo
 Since steal is able to fetch non-code files like css, whose contents are simply inserted into the dom, those values will be set to `undefined` in the callback. For this reason, it's better to put your JavaScript dependencies in the front.
 
 ```javascript
-steal('adder', 'my_module', 'my_module/my_module.css', function(adder, myModule){
+steal('adder', 'my_module', 'app.css', function(adder, myModule){
   // Use adder, myModule
 
   var addFive = adder(5);
