@@ -80,7 +80,17 @@ Alternative, if you use [Grunt](http://gruntjs.com/), there is a [grunt task](ht
 
 # Switching to Steal
 
-Explain how to switch from Require.Js, Browserify.
+Since Steal supports CommonJS and AMD, switching from other module loaders requires minimal effort. Steal supports the `data-main` attribute that RequireJS uses so you can switch your script from:
+
+```html
+<script data-main="scripts/main" src="scripts/require.js"></script>
+```
+
+to:
+
+```html
+<script data-main="scripts/main" src="scripts/steal.js"></script>
+```
 
 ## Convert project
 
