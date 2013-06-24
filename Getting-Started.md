@@ -94,7 +94,29 @@ to:
 
 ## Convert project
 
-Explain how to use pluginify to convert projects to other types.
+Using `steal-convert` you can convert your projects to use a different syntax. For example, say you had a steal script that you wanted to convert to CommonJS:
+
+**main.js**
+```javascript
+steal('module1', 'module2', function(module1, module2){ ... })
+```
+
+Syntax is defined in your `stealconfig.js` file. You can change syntax at any time:
+
+```javascript
+steal.config({
+      syntax: "commonjs"
+      ...
+});
+```
+
+Then to convert simply run `steal convert` and your complete dependency tree will be converted. The `main.js` you defined above will now look like:
+
+```javascript
+var module1 = require('module1')
+  , module2 = require('module2');
+```
+
 
 ## Create standalone
 
