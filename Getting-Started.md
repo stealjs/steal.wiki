@@ -105,50 +105,9 @@ var adder = require('adder')
 addFive(3); // -> 8
 ```
 
-### Harmony
+### Others
 
-The upcoming version of EMCAScript (the standardized version of JavaScript), ES6, [defines](http://wiki.ecmascript.org/doku.php?id=harmony:modules) a [new syntax](https://gist.github.com/wycats/51c96e3adcdb3a68cbc3) for modules. This new syntax is incompatible with ES5, and therefore will not run in any current browser environment. To get around this Steal does source translation, turning `import` into the function `__import`. For example, this Harmony module:
-
-```javascript
-import { adder } from "adder/adder";
-
-var addFive = adder(5);
-export addFive;
-```
-
-Will be translated to:
-
-```javascript
-var adder = __import("adder/adder");
-
-var addFive = adder(5);
-__export = addFive;
-```
-
-### Defining syntax
-
-Syntax can be defined as a plugin to Steal. In fact all syntaxes are defined this way. Let's define the Harmony syntax as an example:
-
-```javascript
-steal.syntax('harmony', {
-  types: {
-    "js": function(options, success){
-      // Define an alternative fetching strategy for this type.
-    }
-  },
-
-  resolve: function(options){
-    var txt = this.translate(options.text);
-    var fn = new Function('__import', '__export', txt);
-    var exports = {};
-    fn.call(null, steal.require, exports);
-  },
-
-  translate: function(input){
-    // Translate
-  }
-});
-```
+Alternative syntaxes can be defined as plugins. In fact all of the existing syntaxes are defined this way already. Consult the API consultation on [steal.syntax](http://stealjs.com/api/steal.syntax) for more information.
 
 ## Building for production
 
