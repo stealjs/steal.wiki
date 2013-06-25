@@ -146,8 +146,8 @@ Syntax is defined in your `stealconfig.js` file. You can change syntax at any ti
 
 ```javascript
 steal.config({
-      syntax: "commonjs"
-      ...
+  syntax: "commonjs"
+  ...
 });
 ```
 
@@ -163,7 +163,3 @@ Alternatively conversion can be defined from the command line (for scripting pur
 ## Create standalone
 
 Explain how to use pluginify to create a standalone.
-
-# Packages
-
-Explain what packages are, how they can benefit your project, and how to use them.
