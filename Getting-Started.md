@@ -117,7 +117,7 @@ Once you are ready to release your app you should bundle up all of your apps res
 
 Which will produce `app/production.js` with all of your JavaScript dependencies and `app/production.css` with all of your css (if you have any).
 
-Alternative, if you use [Grunt](http://gruntjs.com/), there is a [grunt task](https://github.com/bitovi/grunt-steal) that you can use into your `Gruntfile`.
+Alternative, if you use [Grunt](http://gruntjs.com/), there is a [grunt task](https://github.com/bitovi/grunt-steal) that you can use in your `Gruntfile`.
 
 # Switching to Steal
 
