@@ -23,5 +23,6 @@
 * a way to bring `steal.js` along with steal. - **complete**
    * Possibly as a [postinstall script](https://npmjs.org/doc/scripts.html).
    * Possibly with `steal.js` as its own npm module.
-* Get tests to run and pass - **in progress**
-   * Uses rhino for now. 
+* Get tests to run and pass - **complete**
+   * Uses rhino for now.
+* Multi-build - **planning**
