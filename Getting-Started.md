@@ -44,7 +44,7 @@ In the script tag you set up earlier there is a parameter being passed to steal,
 
 ## app.js
 
-Steal lets you chose from several popular module loading syntaxes. If you've used [node.js](http://nodejs.org/) before you're probably already familiar with CommonJS. A goal of the steal project is to allow you to code in another style you like, as well as import code that uses other syntaxes into your project.
+Steal lets you chose from several popular module loading syntaxes. If you've used [node.js](http://nodejs.org/) before you're probably already familiar with CommonJS. A goal of the steal project is to allow you to code in any style you like, as well as import code that uses other syntaxes into your project.
 
 Here's a quick overview of each style. Let's say you defined a steal module called `adder`.
 
@@ -63,7 +63,7 @@ steal(function(){
 
 ### Steal
 
-Steal comes with it's own syntax using the global `steal` command. Steal will load JavaScript, CoffeeScript, CSs and Less, as well as a variety of templates. When stealing modules, you can point to a folder, say `adder` and steal will fetch the file `adder.js` by default. You can, of course, also point to specific files.
+Steal comes with it's own syntax using the global `steal` command. Steal will load JavaScript, CoffeeScript, Css and Less, as well as a variety of templates. When stealing modules, you can point to a folder, say `adder` and steal will fetch the file `adder.js` by default. You can, of course, also point to specific files.
 
 Since steal is able to fetch non-code files like css, whose contents are simply inserted into the dom, those values will be set to `undefined` in the callback. For this reason, it's better to put your JavaScript dependencies in the front.
 
