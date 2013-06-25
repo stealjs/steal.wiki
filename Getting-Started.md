@@ -68,7 +68,7 @@ Steal comes with it's own syntax using the global `steal` command. Steal will lo
 Since steal is able to fetch non-code files like css, whose contents are simply inserted into the dom, those values will be set to `undefined` in the callback. For this reason, it's better to put your JavaScript dependencies in the front.
 
 ```javascript
-steal('adder', 'my_module', 'app.css', function(adder, myModule){
+steal('./adder', './my_module', './app.css', function(adder, myModule){
   // Use adder, myModule
 
   var addFive = adder(5);
@@ -83,7 +83,7 @@ Superficially AMD looks similar to Steal, with the biggest differences being the
 Listing all of the features of AMD is beyond the scope of this guide, however steal supports the full [AMD spec](https://github.com/amdjs/amdjs-api/wiki/AMD), including [loader plugins](https://github.com/amdjs/amdjs-api/wiki/Loader-Plugins).
 
 ```javascript
-define(['adder', 'my_module'], function(adder, myModule){
+define(['./adder/adder', './my_module/my_module'], function(adder, myModule){
   // Use adder, myModule
   var addFive = adder(5);
   addFive(10); // -> 15
@@ -99,7 +99,7 @@ Steal gives you the best of both works. CommonJS modules are flat, just like in 
 Building on our `adder` module, you can use it in your main `app.js` CommonJS file like so:
 
 ```javascript
-var adder = require('adder')
+var adder = require('./adder/adder')
   , addFive = adder(5);
 
 addFive(3); // -> 8
