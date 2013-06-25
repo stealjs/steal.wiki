@@ -26,10 +26,10 @@ then add a script tag to your page:
 
 Your app can be structured to fit your needs, but roughly speaking you might have something like:
 
+* stealconfig.js
+* stealjs/
+   * steal.js
 * app/
-   * stealconfig.js
-   * stealjs/
-      * steal.js
    * app.html
    * app.js
    * adder/
