@@ -164,8 +164,14 @@ Alternatively conversion can be defined from the command line (for scripting pur
 
 With Steal you can create create a standalone version of your app that doesn't depend on steal. This is useful if you want to reduce your requests to only 1. To create a standalone type:
 
-    steal build --standalone
+    steal build --standalone app
 
 or
 
-    steal build -s
+    steal build -s app
+
+Which will produce a single `.js` file that can be directly inserted into a script tag, like so:
+
+```html
+<script src="app.js"></script>
+```
