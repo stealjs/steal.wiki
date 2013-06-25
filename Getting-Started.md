@@ -142,23 +142,12 @@ Using `steal-convert` you can convert your projects to use a different syntax. F
 steal('module1', 'module2', function(module1, module2){ ... })
 ```
 
-Syntax is defined in your `stealconfig.js` file. You can change syntax at any time:
-
-```javascript
-steal.config({
-  syntax: "commonjs"
-  ...
-});
-```
-
-Then to convert simply run `steal convert` and your complete dependency tree will be converted. The `main.js` you defined above will now look like:
+Then to convert simply run `steal convert --to commonjs` and your complete dependency tree will be converted. The `main.js` you defined above will now look like:
 
 ```javascript
 var module1 = require('module1')
   , module2 = require('module2');
 ```
-
-Alternatively conversion can be defined from the command line (for scripting purposes) like so: `steal convert --to commonjs`.
 
 ## Create standalone
 
