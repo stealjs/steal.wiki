@@ -78,12 +78,12 @@ steal('./adder', './my_module', './app.css', function(adder, myModule){
 
 ### AMD
 
-Superficially AMD looks similar to steal, with the biggest differences being the use of the global function `define` which takes an array as the first argument (as opposed to listing the dependencies as separate arguments. Actually with AMD you can use either `define` or `require` to load modules.
+Superficially AMD looks similar to steal, with the biggest differences being the use of the global function `define` which takes an array as the first argument (as opposed to listing the dependencies as separate arguments. If you are not defining a module, but rather just using other modules (as you would be doing in your main .js file), use `require` instead.
 
 Listing all of the features of AMD is beyond the scope of this guide, however steal supports the full [AMD spec](https://github.com/amdjs/amdjs-api/wiki/AMD), including [loader plugins](https://github.com/amdjs/amdjs-api/wiki/Loader-Plugins).
 
 ```javascript
-define(['./adder/adder', './my_module/my_module'], function(adder, myModule){
+require(['./adder/adder', './my_module/my_module'], function(adder, myModule){
   // Use adder, myModule
   var addFive = adder(5);
   addFive(10); // -> 15
