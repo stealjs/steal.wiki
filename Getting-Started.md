@@ -162,4 +162,10 @@ Alternatively conversion can be defined from the command line (for scripting pur
 
 ## Create standalone
 
-Explain how to use pluginify to create a standalone.
+With Steal you can create create a standalone version of your app that doesn't depend on steal. This is useful if you want to reduce your requests to only 1. To create a standalone type:
+
+    steal build --standalone
+
+or
+
+    steal build -s
