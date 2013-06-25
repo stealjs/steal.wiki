@@ -113,7 +113,7 @@ Alternative syntaxes can be defined as plugins. In fact all of the existing synt
 
 Once you are ready to release your app you should bundle up all of your apps resources by using steal's `build` command. Building is as simple as:
 
-    steal build app.js
+    steal build app/app.js
 
 Which will produce `production.js` with all of your JavaScript dependencies and `production.css` with all of your css (if you have any).
 
