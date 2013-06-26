@@ -119,6 +119,18 @@ Which will produce `app/production.js` with all of your JavaScript dependencies 
 
 Alternative, if you use [Grunt](http://gruntjs.com/), there is a [grunt task](https://github.com/bitovi/grunt-steal) that you can use in your `Gruntfile`.
 
+Build can also be used programmatically in Node.js. If you wanted to integrate `steal-build` into your own build process you might use it like so:
+
+```javascript
+var build = require("steal").build;
+
+build("app/app.js", function(){
+  // All done
+});
+```
+
+### Packages
+
 # Switching to Steal
 
 Since Steal supports CommonJS and AMD, switching from other module loaders requires minimal effort. Steal supports the `data-main` attribute that RequireJS uses so you can switch your script from:
