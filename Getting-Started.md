@@ -25,8 +25,7 @@ This sets up `steal.js` in your project. Steal.js is the only script tag you'll 
 Your app can be structured to fit your needs, but roughly speaking you might have something like:
 
 * stealconfig.js
-* stealjs/
-   * steal.js
+* steal.js
 * app/
    * app.html
    * app.js
@@ -35,8 +34,6 @@ Your app can be structured to fit your needs, but roughly speaking you might hav
    * my_module/
       * my_module.js
       * my_module.less
-
-In order to make the creation of your application's skeleton easier you can use a [Yeoman](http://yeoman.io/) [generator](https://github.com/bitovi/steal-yeoman).
 
 In the script tag you set up earlier there is a parameter being passed to steal, `app`. This tells steal that the starting point for your application (the main file) is at `app/app.js`. So now let's open up that file and begin coding.
 
