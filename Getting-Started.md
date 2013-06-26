@@ -131,9 +131,9 @@ build("app/app.js", function(){
 
 # Packages
 
-Typical SPA's have one big file download that contains all the JavaScript needed by the application.  Steal allows you to break up that one file concise seperate modules and dynamically creates packages for overlapping depdencies and load them on-demand.
+Typical single page applications have one big file download that contains all the JavaScript needed by the application.  Steal allows you to break up that one file concise seperate modules and dynamically creates packages for overlapping dependencies and load them on-demand.
 
-For example, say your website has 3 different modules that define your application: tasks, account, chat.  Each of these modules probably have overlapping depedencies such as controls like a modal or CSS styles.
+For example, say your website has 3 different modules that define your application: tasks, account, chat.  Each of these modules probably have overlapping dependencies such as controls like a modal or CSS styles.
 
 			App
 			 |
@@ -142,7 +142,7 @@ For example, say your website has 3 different modules that define your applicati
 	   \    /
 	    modal
     
-As the application grows it becomes difficult to manage the shared depedencies and determine the overlap given the different modules.  Steal handles this dynamically with the Packages plugin; simply define each top-level package like:
+As the application grows it becomes difficult to manage the shared dependencies and determine the overlap given the different modules.  Steal handles this dynamically with the Packages plugin; simply define each top-level package like:
 
 	steal('./app', function(App){
 	
