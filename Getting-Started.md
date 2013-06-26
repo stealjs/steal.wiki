@@ -129,31 +129,46 @@ build("app/app.js", function(){
 });
 ```
 
-### Packages
+# Packages
 
-Steal allows you to add `packages` to your app so that you can develop apps side by side with shared dependencies without any having to know about the other. Let's restructure our app to explain how it works.  Let's say the structure of your app is:
+Typical SPA's have one big file download that contains all the JavaScript needed by the application.  Steal allows you to break up that one file concise seperate modules and dynamically creates packages for overlapping depdencies and load them on-demand.
 
-* stealconfig.js
-* stealjs/
-   * steal.js
-* apps/
-   * apps.js
-   * contacts/
-      * contacts.js
-   * tasks/
-      * tasks.js
-   * adder/
-      * adder.js
+For example, say your website has 3 different modules that define your application: tasks, account, chat.  Each of these modules probably have overlapping depedencies such as controls like a modal or CSS styles.
 
-Where `contacts` and `tasks` are separate applications with their own dependencies, sharing only `adder` in common. You can consolidate all of these apps within `apps.js` into packages.
+			App
+			 |
+	   /     |     \
+	tasks  chat   account
+	   \    /
+	    modal
+    
+As the application grows it becomes difficult to manage the shared depedencies and determine the overlap given the different modules.  Steal handles this dynamically with the Packages plugin; simply define each package like:
 
-**apps.js**
+	steal('./app', function(App){
+	
+		return new App({
+		
+			'.chat click':function(){
+				// say the user clicks chat link, 
+				// now we need to load the package
+				// based on this logic
+				steal('chat', function(){ ... });
+			}
+			
+		});
+		
+	}).packages('chat', 'tasks', 'account');
+	
+Steal will dynamically generate a depedency map at build time that defines each package along withs it CSS and JavaScript depedencies.  It might resemble something like:
 
-```javascript
-steal(function(){
-
-}).packages("apps/tasks", "apps/contacts");
-```
+	-- production.js -- 
+	steal.make({ 
+		id:"wildcat/packages/chat.css", 
+		has:"chat.css", 
+		needs: [ "chat-tasks.js", "chat-tasks.css" ] 
+	});
+	
+Prestio!
 
 # Switching to Steal
 
