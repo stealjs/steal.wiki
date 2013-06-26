@@ -14,12 +14,10 @@ To get Steal setup simply type the following command within the root folder of y
 
     steal install
 
-Which will create the files `stealconfig.js` and `stealjs/steal.js`.
-
-then add a script tag to your page:
+This sets up `steal.js` in your project. Steal.js is the only script tag you'll need in your application. It does dependency management for your project, and loads plugins for things like Less and CoffeeScript compilation. Once you've `install`ed steal.js, you can start using it in your project immediately. Just add the script tag to your page:
 
 ```html
-<script src="stealjs/steal.js?app"></script>
+<script src="steal.js?app"></script>
 ```
 
 # Building an app
