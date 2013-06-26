@@ -58,7 +58,7 @@ steal(function(){
 
 ### Steal
 
-Steal comes with it's own syntax using the global `steal` command. Steal will load JavaScript, CoffeeScript, Css and Less, as well as a variety of templates. When stealing modules, you can point to a folder, say `adder` and steal will fetch the file `adder.js` by default. You can, of course, also point to specific files.
+Steal comes with it's own syntax using the global `steal` function. Steal adds features on top of traditional dependency management, such as plugins for CoffeeScript and Less. When stealing modules, you can point to a folder, say `adder` and steal will fetch the file `adder.js` by default. You can, of course, also point to specific files.
 
 Since steal is able to fetch non-code files like css, whose contents are simply inserted into the dom, those values will be set to `undefined` in the callback. For this reason, it's better to put your JavaScript dependencies in the front.
 
@@ -102,7 +102,7 @@ addFive(3); // -> 8
 
 ### Others
 
-Alternative syntaxes can be defined as plugins. In fact all of the existing syntaxes are defined this way already. Consult the API on [steal.syntax](http://stealjs.com/api/steal.syntax) for more information.
+Alternative syntaxes can be defined as plugins. In fact all of the existing syntaxes are defined this way already. Consult the API on configuring [syntax](http://stealjs.com/api/syntax) for more information.
 
 ## Building for production
 
@@ -140,6 +140,8 @@ For example, say your website has 3 different modules that define your applicati
 As the application grows it becomes difficult to manage the shared dependencies and determine the overlap given the different modules.  Steal handles this dynamically with the Packages plugin; simply define each top-level package like:
 
 ```javascript
+steal.config("packages", ["chat", "tasks", "account"]);
+
 steal('./app', function(App){
 	
   return new App({
@@ -151,7 +153,7 @@ steal('./app', function(App){
     }
   });
 		
-}).packages('chat', 'tasks', 'account');
+});
 ```
 	
 Steal will dynamically generate a depedency map at build time that defines each package along withs it CSS and JavaScript depedencies.  The end generated code will resemble something like:
@@ -176,7 +178,7 @@ Since Steal supports CommonJS and AMD, switching from other module loaders requi
 to:
 
 ```html
-<script data-main="scripts/main" src="stealjs/steal.js"></script>
+<script data-main="scripts/main" src="steal.js"></script>
 ```
 
 ## Convert project
