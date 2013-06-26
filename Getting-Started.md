@@ -107,7 +107,7 @@ addFive(3); // -> 8
 
 ### Others
 
-Alternative syntaxes can be defined as plugins. In fact all of the existing syntaxes are defined this way already. Consult the API consultation on [steal.syntax](http://stealjs.com/api/steal.syntax) for more information.
+Alternative syntaxes can be defined as plugins. In fact all of the existing syntaxes are defined this way already. Consult the API on [steal.syntax](http://stealjs.com/api/steal.syntax) for more information.
 
 ## Building for production
 
