@@ -181,19 +181,19 @@ Since Steal supports CommonJS and AMD, switching from other module loaders requi
 to:
 
 ```html
-<script data-main="scripts/main" src="scripts/steal.js"></script>
+<script data-main="scripts/main" src="stealjs/steal.js"></script>
 ```
 
 ## Convert project
 
-Using `steal-convert` you can convert your projects to use a different syntax. For example, say you had a steal script that you wanted to convert to CommonJS:
+Using `steal-convert` you can convert your projects to use a different syntax. This might be useful if you have many different dependencies using different syntaxes and you would like to consolidate them. For example, say you had a steal script that you wanted to convert to CommonJS:
 
 **main.js**
 ```javascript
 steal('module1', 'module2', function(module1, module2){ ... })
 ```
 
-Then to convert simply run `steal convert --to commonjs` and your complete dependency tree will be converted. The `main.js` you defined above will now look like:
+To convert simply run `steal convert --to commonjs` and your complete dependency tree will be converted. The `main.js` you defined above will now look like:
 
 ```javascript
 var module1 = require('module1')
