@@ -111,7 +111,7 @@ Alternative syntaxes can be defined as plugins. In fact all of the existing synt
 
 ## Building for production
 
-Once you are ready to release your app you should bundle up all of your apps resources by using steal's `build` command. Building is as simple as:
+Once you are ready to release your app you should bundle up all of your app's resources by using Steal's `build` command. Building is as simple as:
 
     steal build app/app.js
 
