@@ -142,24 +142,22 @@ For example, say your website has 3 different modules that define your applicati
 	   \    /
 	    modal
     
-As the application grows it becomes difficult to manage the shared depedencies and determine the overlap given the different modules.  Steal handles this dynamically with the Packages plugin; simply define each package like:
+As the application grows it becomes difficult to manage the shared depedencies and determine the overlap given the different modules.  Steal handles this dynamically with the Packages plugin; simply define each top-level package like:
 
 	steal('./app', function(App){
 	
 		return new App({
-		
 			'.chat click':function(){
 				// say the user clicks chat link, 
 				// now we need to load the package
 				// based on this logic
-				steal('chat', function(){ ... });
+				steal('chat', function(Chat){ ... });
 			}
-			
 		});
 		
 	}).packages('chat', 'tasks', 'account');
 	
-Steal will dynamically generate a depedency map at build time that defines each package along withs it CSS and JavaScript depedencies.  It might resemble something like:
+Steal will dynamically generate a depedency map at build time that defines each package along withs it CSS and JavaScript depedencies.  The end generated code will resemble something like:
 
 	-- production.js -- 
 	steal.make({ 
@@ -168,7 +166,7 @@ Steal will dynamically generate a depedency map at build time that defines each 
 		needs: [ "chat-tasks.js", "chat-tasks.css" ] 
 	});
 	
-Prestio!
+In this example, steal created a shared depedency between chat and tasks that is only downloaded when one of those are invoked.  Thats it!
 
 # Switching to Steal
 
