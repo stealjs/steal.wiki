@@ -131,6 +131,30 @@ build("app/app.js", function(){
 
 ### Packages
 
+Steal allows you to add `packages` to your app so that you can develop apps side by side with shared dependencies without any having to know about the other. Let's restructure our app to explain how it works.  Let's say the structure of your app is:
+
+* stealconfig.js
+* stealjs/
+   * steal.js
+* apps/
+   * apps.js
+   * contacts/
+      * contacts.js
+   * tasks/
+      * tasks.js
+   * adder/
+      * adder.js
+
+Where `contacts` and `tasks` are separate applications with their own dependencies, sharing only `adder` in common. You can consolidate all of these apps within `apps.js` into packages.
+
+**apps.js**
+
+```javascript
+steal(function(){
+
+}).packages("apps/tasks", "apps/contacts");
+```
+
 # Switching to Steal
 
 Since Steal supports CommonJS and AMD, switching from other module loaders requires minimal effort. Steal supports the `data-main` attribute that RequireJS uses so you can switch your script from:
