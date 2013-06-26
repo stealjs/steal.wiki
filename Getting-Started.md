@@ -44,9 +44,9 @@ In the script tag you set up earlier there is a parameter being passed to steal,
 
 ## app.js
 
-Steal lets you chose from several popular module loading syntaxes. If you've used [node.js](http://nodejs.org/) before you're probably already familiar with CommonJS. A goal of the steal project is to allow you to code in any style you like, as well as import code that uses other syntaxes into your project.
+Steal lets you chose from several popular module loading syntaxes. If you've used [node.js](http://nodejs.org/) before you're probably already familiar with CommonJS. A goal of the steal project is to allow you to code in any style you like, as well as import code that uses other syntaxes into your project. Some of your dependencies may come from NPM, Bower, or the web, and use any number of module syntaxes. It shouldn't be your job to convert each dependency, it should just work.
 
-Here's a quick overview of each style. Let's say you defined a steal module called `adder`.
+Here's a quick overview of each style. Let's say you defined a steal module called `adder`. Adder takes a number `a` and returns a function that, when called, returns the sum of `a + b`.
 
 **adder.js**
 ```javascript
