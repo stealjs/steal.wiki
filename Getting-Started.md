@@ -174,34 +174,21 @@ to:
 <script data-main="scripts/main" src="steal.js"></script>
 ```
 
-## Convert project
+## Distributing
 
-Using `steal-convert` you can convert your projects to use a different syntax. This might be useful if you have many different dependencies using different syntaxes and you would like to consolidate them. For example, say you had a steal script that you wanted to convert to CommonJS:
+Steal makes it easy to distribute your application in a variety of formats depending on your needs. Steal makes it easy to convert your project to other formats. For example, you might develop a library in AMD, but want to distribute it as CommonJS and Steal, creating `dist/my_lib.amd.js`, `dist/my_lib.commonjs.js`, and `dist/my_lib.steal.js`. You can accomplish this by running:
 
-**main.js**
-```javascript
-steal('module1', 'module2', function(module1, module2){ ... })
-```
+    steal build --to commonjs my_lib.js
+    steal build --to steal my_lib.js
 
-To convert simply run `steal convert --to commonjs` and your complete dependency tree will be converted. The `main.js` you defined above will now look like:
+You might also want to build your project with steal.js packaged.
 
-```javascript
-var module1 = require('module1')
-  , module2 = require('module2');
-```
+    steal build --with-steal my_lib.js
 
-# Create standalone
+Package your app as a standalone and send to another folder. The standalone can be added to your page in a script tag without needing steal.js.
 
-With Steal you can create create a standalone version of your app that doesn't depend on steal. This is useful if you want to reduce your requests to only 1. To create a standalone type:
+    steal build --standalone app.js --out scripts/app.production.js
 
-    steal build --standalone app
+Steal also includes a multi-build system that, like [packages](#packages), allows you to share dependencies between modules. To build with the multi-build, simply pass all of your applications into `steal-build`:
 
-or
-
-    steal build -s app
-
-Which will produce a single `.js` file that can be directly inserted into a script tag, like so:
-
-```html
-<script src="app.js"></script>
-```
+    steal build apps/app1/app1.js apps/app2/app2.js --packages-out packages/
