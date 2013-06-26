@@ -144,18 +144,20 @@ For example, say your website has 3 different modules that define your applicati
     
 As the application grows it becomes difficult to manage the shared dependencies and determine the overlap given the different modules.  Steal handles this dynamically with the Packages plugin; simply define each top-level package like:
 
-	steal('./app', function(App){
+```javascript
+steal('./app', function(App){
 	
-		return new App({
-			'.chat click':function(){
-				// say the user clicks chat link, 
-				// now we need to load the package
-				// based on this logic
-				steal('chat', function(Chat){ ... });
-			}
-		});
+  return new App({
+    '.chat click':function(){
+      // say the user clicks chat link, 
+      // now we need to load the package
+      // based on this logic
+      steal('chat', function(Chat){ ... });
+    }
+  });
 		
-	}).packages('chat', 'tasks', 'account');
+}).packages('chat', 'tasks', 'account');
+```
 	
 Steal will dynamically generate a depedency map at build time that defines each package along withs it CSS and JavaScript depedencies.  The end generated code will resemble something like:
 
