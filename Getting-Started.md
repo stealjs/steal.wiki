@@ -149,7 +149,7 @@ var module1 = require('module1')
   , module2 = require('module2');
 ```
 
-## Create standalone
+# Create standalone
 
 With Steal you can create create a standalone version of your app that doesn't depend on steal. This is useful if you want to reduce your requests to only 1. To create a standalone type:
 
