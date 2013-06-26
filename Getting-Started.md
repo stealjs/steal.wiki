@@ -156,14 +156,7 @@ steal('./app', function(App){
 });
 ```
 	
-Steal will dynamically generate a depedency map at build time that defines each package along withs it CSS and JavaScript depedencies.  The end generated code will resemble something like:
-
-	-- production.js -- 
-	steal.make({ 
-		id:"wildcat/packages/chat.css", 
-		has:"chat.css", 
-		needs: [ "chat-tasks.js", "chat-tasks.css" ] 
-	});
+Steal will dynamically generate a depedency map at build time that defines each package along withs it CSS and JavaScript depedencies.  
 	
 In this example, steal created a shared depedency between chat and tasks that is only downloaded when one of those are invoked.  Thats it!
 
