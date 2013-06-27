@@ -6,7 +6,7 @@ __Steal__ provides infrastructure for managing dependencies in your projects. It
 
     npm install -g steal
 
-Installing steal gives you [steal.js](https://github.com/bitovi/steal.js) and the steal build tools.
+Installing steal gives you [steal.js](https://github.com/bitovi/steal.js) and the steal build tools. Steal.js is the dependency management core of your application. In development it allows you to make changes and see them simply by refreshing the page. The steal build tools are what you'll use to create the production version of your app, or distributable versions of your library.
 
 # Start using Steal
 
