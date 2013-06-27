@@ -117,9 +117,12 @@ Which will produce `app/production.js` with all of your JavaScript dependencies 
 Alternative, if you use [Grunt](http://gruntjs.com/), there is a [grunt task](https://github.com/alexisabril/grunt-steal) that you can use in your `Gruntfile`. Here's an example of a simple Grunt configuration for typical applications:
 
 ```javascript
-steal: {
-   build: ['path/to/app.js', 'path/to/app2/app2.js']
-}
+grunt.initConfig({
+   steal: {
+      build: ["path/to/app.js", "path/to/app2/app2.js"],
+      out: "path/to/production.js"
+   }
+});
 ```
 
 ### Programmatic
