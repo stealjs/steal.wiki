@@ -192,3 +192,16 @@ Package your app as a standalone and send to another folder. The standalone can 
 Steal also includes a multi-build system that, like [packages](#packages), allows you to share dependencies between modules. To build with the multi-build, simply pass all of your applications into `steal-build`:
 
     steal build apps/app1/app1.js apps/app2/app2.js --packages-out packages/
+
+See `steal-build`'s help documentation for the full command line options.
+
+    Usage: steal-build [options] <file ...>
+
+    Options:
+
+      -h, --help         output usage information
+      -V, --version      output the version number
+      -o, --out [folder] Name of the application folder
+      -t, --to [syntax]  Syntax to convert project to
+      -s, --standalone   Create a standalone version without steal
+      -w, --with-steal   Package steal along with <files>
