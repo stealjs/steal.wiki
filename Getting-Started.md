@@ -118,7 +118,7 @@ Alternative, if you use [Grunt](http://gruntjs.com/), there is a [grunt task](ht
 
 ```javascript
 steal: {
-    build: ['path/to/build.js', 'path/to/app2/build.js']
+   build: ['path/to/app.js', 'path/to/app2/app2.js']
 }
 ```
 
