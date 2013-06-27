@@ -112,7 +112,11 @@ Once you are ready to release your app you should bundle up all of your app's re
 
 Which will produce `app/production.js` with all of your JavaScript dependencies and `app/production.css` with all of your css (if you have any).
 
+### Grunt
+
 Alternative, if you use [Grunt](http://gruntjs.com/), there is a [grunt task](https://github.com/bitovi/grunt-steal) that you can use in your `Gruntfile`.
+
+### Programmatic
 
 Build can also be used programmatically in Node.js. If you wanted to integrate `steal-build` into your own build process you might use it like so:
 
