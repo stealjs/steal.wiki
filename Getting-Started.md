@@ -114,7 +114,13 @@ Which will produce `app/production.js` with all of your JavaScript dependencies 
 
 ### Grunt
 
-Alternative, if you use [Grunt](http://gruntjs.com/), there is a [grunt task](https://github.com/alexisabril/grunt-steal) that you can use in your `Gruntfile`.
+Alternative, if you use [Grunt](http://gruntjs.com/), there is a [grunt task](https://github.com/alexisabril/grunt-steal) that you can use in your `Gruntfile`. Here's an example of a simple Grunt configuration for typical applications:
+
+```javascript
+steal: {
+    build: ['path/to/build.js', 'path/to/app2/build.js']
+}
+```
 
 ### Programmatic
 
