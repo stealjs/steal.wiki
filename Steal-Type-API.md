@@ -18,7 +18,9 @@ steal({
 ### foo_build.js
 ```javascript
 steal({
-  'can/util': 'can/util/standalone'
+  map: {
+    'can/util': 'can/util/standalone'
+  }
 }, 'can/util', function(can) {
   // DOM-less implementation
 });
