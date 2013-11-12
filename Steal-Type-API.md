@@ -25,3 +25,5 @@ steal({
   // DOM-less implementation
 });
 ```
+
+In this example `foo.js` is the base implementation of the `foo` type. It includes the option `build` which points to the alternate implementation `foo_build`.
