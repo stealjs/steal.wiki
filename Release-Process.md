@@ -4,3 +4,4 @@
 4. Commit to master.
 5. Create a tag.
 6. Publish.
+7. Generate new docs.
