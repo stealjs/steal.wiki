@@ -6,7 +6,6 @@
 - [Import styles](#import-styles)
   - [Create and import a less file](#create-and-import-a-less-file)
   - [Install and import bootstrap](#install-and-import-bootstrap)
-- [Setup hot module swapping]
 - [Create an ES6 exporting module and modlet](#create-an-es6-exporting-module-and-modlet)
 - [Create a test with dependency injection](#create-test-with-dependency-injection)
 - [Import a global script in a CJS modlet](#import-a-global-script-in-a-cjs-modlet)
