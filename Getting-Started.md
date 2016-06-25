@@ -651,7 +651,6 @@ Update _package.json_ to:
   "dependencies": {
     "bootstrap": "^3.3.6",
     "jquery": "^3.0.0",
-    "jqueryui": "^1.11.1",
     "justifiedGallery": "^3.6.2",
     "steal": "^0.16.21"
   },
