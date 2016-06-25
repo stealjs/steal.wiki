@@ -653,10 +653,10 @@ Update _package.json_ to:
     "jquery": "^3.0.0",
     "jqueryui": "^1.11.1",
     "justifiedGallery": "^3.6.2",
-    "steal": "^0.16.21",
-    "steal-tools": "^0.16.4"
+    "steal": "^0.16.21"
   },
   "devDependencies": {
+    "steal-tools": "^0.16.5"
     "steal-qunit": "^0.1.1"
   },
   "system": {
