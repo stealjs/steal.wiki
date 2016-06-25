@@ -656,7 +656,7 @@ Update _package.json_ to:
     "steal": "^0.16.21"
   },
   "devDependencies": {
-    "steal-tools": "^0.16.5"
+    "steal-tools": "^0.16.5",
     "steal-qunit": "^0.1.1"
   },
   "system": {
