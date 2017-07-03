@@ -1,4 +1,4 @@
-1. Test IE8 and IE9 to ensure no breakage.
+1. Test IE9 to ensure no breakage.
 2. Bump the `bower.json` and `package.json` version numbers.
 3. Do a build (will set the version correctly).
 4. Commit to master.
