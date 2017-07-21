@@ -121,6 +121,15 @@ Reload _myhub.html_ to see your changes.
 
 ## Import styles
 
+### Install steal-less
+
+Processing of css and less require _steal-css_ and _steal-less_ packages, respectively.
+The latter depends on the former, so installing it pulls in both.
+
+```
+> npm install steal-less --save
+```
+
 ### Create and import a less file
 
 Create _myhub.less_ with:
